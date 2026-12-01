@@ -19,12 +19,16 @@ Todas las imágenes de `anatomia/` son renders propios del modelo **Z-Anatomy** 
 | `anatomia/fatiga_34.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
 | `anatomia/fatiga_espalda.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
 | `anatomia/fatiga_frente.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
+| `anatomia/femur_aislado.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
 | `anatomia/grasa_lateral_12.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
 | `anatomia/grasa_lateral_20.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
 | `anatomia/grasa_lateral_30.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
 | `anatomia/muscular_34.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
 | `anatomia/muscular_espalda.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
 | `anatomia/muscular_frente.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
+| `anatomia/primer_plano_cuadriceps.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
+| `anatomia/primer_plano_deltoides.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
+| `anatomia/primer_plano_espalda_alta.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
 | `anatomia/rayos_x_34.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
 | `anatomia/rayos_x_frente.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
 | `anatomia/seleccion_deltoides_34.png` | CC BY-SA 4.0 (derivado de Z-Anatomy / BodyParts3D) |
